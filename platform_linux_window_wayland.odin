@@ -274,6 +274,8 @@ toplevel_listener := wl.XDG_Toplevel_Listener {
 		height: c.int32_t,
 		states: ^wl.Array,
 	) {
+		if s.window == nil do return
+
 		w := int(width)
 		h := int(height)
 
